@@ -1,3 +1,5 @@
 .env
 kd_output/
 __pycache__/
+node_modules/
+.vercel/

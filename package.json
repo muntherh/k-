@@ -1,0 +1,10 @@
+{
+  "name": "kdollar-web",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "K$ playground for the browser, with optional Vercel functions for real images, videos and agents",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}
