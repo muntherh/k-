@@ -1,0 +1,32 @@
+# functions, conditions and loops
+
+fn grade(score) {
+  if score >= 90 { return "A" }
+  elif score >= 80 { return "B" }
+  elif score >= 70 { return "C" }
+  else { return "keep going" }
+}
+
+for s in [95, 83, 71, 40] {
+  say s, "->", grade(s)
+}
+
+# the last line of a function is its answer
+fn square(x) { x * x }
+say "squares:", map(range(1, 6), square)
+
+# loop with position + value
+for i, fruit in ["date", "mango", "banana"] {
+  say "${i + 1}. ${fruit}"
+}
+
+let total = 0
+let n = 1
+while n <= 100 {
+  total += n
+  n += 1
+}
+say "1 + 2 + ... + 100 =", total
+
+# pipes: send a value through functions
+"k dollar" -> upper -> print

@@ -1,0 +1,15 @@
+# images: demo mode makes free placeholder pictures,
+# with OPENAI_API_KEY or REPLICATE_API_TOKEN it makes real ones
+
+let pic = image("a golden falcon flying over Muscat at sunset, cinematic", size="wide")
+say "saved:", pic
+
+# write text on it (free, local)
+let poster = caption(pic, "K$ Studio")
+say "poster:", poster
+
+# make several in a loop
+let ideas = ["a robot drinking karak tea", "a desert at night full of stars"]
+for idea in ideas {
+  say "->", image(idea)
+}

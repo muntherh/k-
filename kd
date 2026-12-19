@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# K$ launcher for Mac / Linux
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$DIR/kd.py" "$@"

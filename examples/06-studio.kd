@@ -1,0 +1,13 @@
+# K$ studio: an agent writes ideas, then K$ turns them into pictures and a video
+
+let writer = agent("Writer", "You write short visual prompts for an image AI. Reply with the prompt only, no quotes.")
+
+let scenes = []
+for topic in ["a student coding at night", "a science club workshop", "a startup team celebrating"] {
+  let prompt = writer.ask("Make a cinematic image prompt about: " + topic)
+  say "✍️ ", prompt
+  push(scenes, image(prompt, size="wide"))
+}
+
+let film = slideshow(scenes, seconds=2, out="kd_output/studio.mp4")
+say "🎬 done:", film

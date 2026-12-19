@@ -1,0 +1,20 @@
+# agents: AI helpers that remember the chat and can use your functions
+# real answers need ANTHROPIC_API_KEY and: pip install anthropic
+# in demo mode the agent just repeats your message, and uses a tool when you name it
+
+fn weather(city) {
+  "Tools can be any K$ function. The doc line is what the agent reads."
+  let fake = {"Muscat": "31C sunny", "Salalah": "24C cloudy"}
+  for name in fake.keys() {
+    if has(city, name) { return fake[name] }
+  }
+  return "no data for " + city
+}
+
+let helper = agent("Noor", "You are a friendly assistant. Answer in one short sentence.", tools=[weather])
+
+say helper.ask("Check the weather in Muscat please")
+say helper.ask("And what did I just ask you?")
+
+# a quick one-off question, no memory
+say ai("Give me one tip for learning C++")

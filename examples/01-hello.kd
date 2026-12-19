@@ -1,0 +1,11 @@
+# K$ - first program
+let name = "Munther"
+let year = 2026
+say "Hello ${name}! Welcome to K$ in ${year}"
+
+let langs = ["K$", "Python", "C++"]
+push(langs, "JavaScript")
+say "I know ${len(langs)} languages:", langs.join(", ")
+
+let me = {"name": name, "city": "Muscat", "club": "CIS Science Club"}
+say me.name, "lives in", me.city

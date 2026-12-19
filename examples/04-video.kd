@@ -1,0 +1,10 @@
+# videos: demo mode zooms into a placeholder picture (needs ffmpeg),
+# with REPLICATE_API_TOKEN it makes a real AI video
+
+let clip = video("waves hitting the rocks at Qurum beach", seconds=4)
+say "video:", clip
+
+# turn pictures into a video with a slow zoom (free, uses ffmpeg)
+let pics = [image("sunrise over the mountains"), image("busy souq at noon"), image("city lights at night")]
+let film = slideshow(pics, seconds=2, out="kd_output/my-day.mp4")
+say "slideshow:", film
